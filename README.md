@@ -21,6 +21,7 @@ cp .env.example .env
 pnpm infra:up      # PostgreSQL and Redis
 pnpm db:setup      # migrations and demo seed (safe to re-run)
 pnpm dev:api       # Notification API on http://localhost:3000
+pnpm dev:worker    # outbox relay + delivery worker (retries, backoff, dead-letter queue)
 pnpm verify        # format check, lint, typecheck, tests (needs Docker for Testcontainers)
 pnpm infra:down
 ```
