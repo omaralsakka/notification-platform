@@ -14,7 +14,9 @@
     "format:check": "prettier --check .",
     "verify": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test",
     "infra:up": "docker compose -f infra/docker-compose.yml up -d postgres redis",
-    "infra:down": "docker compose -f infra/docker-compose.yml down"
+    "infra:down": "docker compose -f infra/docker-compose.yml down",
+    "db:setup": "pnpm --filter db run setup",
+    "dev:api": "pnpm --filter api dev"
   },
   "devDependencies": {
     "@eslint/js": "catalog:",

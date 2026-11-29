@@ -6,7 +6,7 @@
     ".": "./src/index.ts"
   },
   "scripts": {
-    "setup": "node src/cli/setup.ts",
+    "setup": "node --env-file-if-exists=../../.env src/cli/setup.ts",
     "typecheck": "tsc -p tsconfig.json",
     "test": "vitest run"
   },
